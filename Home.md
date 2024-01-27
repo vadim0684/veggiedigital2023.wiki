@@ -1,1 +1,1 @@
-Welcome to the veggiedigital2023 wiki![veggie-digital.com](https://veggie-digital.com/)
+Welcome to the veggiedigital2023 wiki! https://veggie-digital.com
